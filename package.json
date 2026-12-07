@@ -1,0 +1,26 @@
+{
+  "name": "motif-studio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "造像纹样 / 幡帐图案 / 法器装饰 可复用贴图与纹样单元系统",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "smoke": "npm run build && node scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "opentype.js": "^1.3.4",
+    "paper": "^0.12.17"
+  },
+  "devDependencies": {
+    "@types/opentype.js": "^1.3.8",
+    "@types/paper": "^0.12.3",
+    "playwright": "^1.65.2",
+    "typescript": "~5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.8"
+  }
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>纹样单元系统 · 造像 / 幡帐 / 法器</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #14171e; color: #d5dce8;
+        font-family: 'Segoe UI', 'Microsoft YaHei', system-ui, sans-serif; }
+      #app { display: grid; height: 100vh;
+        grid-template-columns: 240px 1fr 280px;
+        grid-template-rows: 1fr auto;
+        grid-template-areas: 'lib canvas insp' 'bottom bottom bottom'; }
+      #lib { grid-area: lib; background: #1a1f28; border-right: 1px solid #2c3340; min-height: 0; }
+      #canvas { grid-area: canvas; min-width: 0; min-height: 0; }
+      #insp { grid-area: insp; background: #1a1f28; border-left: 1px solid #2c3340; min-height: 0; }
+      #bottom { grid-area: bottom; display: grid; grid-template-columns: 1fr 1fr;
+        background: #1a1f28; border-top: 1px solid #2c3340; }
+      #bottom > *:first-child { border-right: 1px solid #2c3340; }
+      .panel-title { padding: 8px 10px 0; font-size: 12px; color: #9aa4b5; font-weight: 600; }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <div id="lib">
+        <div class="panel-title">纹样单元库(拖到画布区域)</div>
+        <unit-library style="height: calc(100% - 26px); display:block"></unit-library>
+      </div>
+      <region-canvas id="canvas"></region-canvas>
+      <inspector-panel id="insp"></inspector-panel>
+      <div id="bottom">
+        <text-panel></text-panel>
+        <export-panel></export-panel>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
