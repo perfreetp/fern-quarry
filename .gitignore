@@ -16,3 +16,9 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# 运行时数据与构建产物
+server/data/
+web/dist/
+*.log
+.DS_Store

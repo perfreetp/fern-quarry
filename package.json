@@ -1,0 +1,14 @@
+{
+  "name": "lit-review-platform",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "科研团队文献筛选与结构化标注协作平台(文献登记单 / 标注任务单 / 核对意见单)",
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "dev:server": "node --no-warnings server/src/server.js",
+    "seed:reset": "node --no-warnings server/src/seed.js --reset",
+    "build": "npm --prefix web run build",
+    "test:engine": "node --no-warnings scripts/test-engine.js"
+  }
+}
