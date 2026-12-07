@@ -1,0 +1,17 @@
+{
+  "name": "ms-peak-review-platform",
+  "private": true,
+  "version": "1.0.0",
+  "description": "代谢组学质谱峰复核与异常回溯平台(Vue3 + Node + SQLite + Playwright)",
+  "scripts": {
+    "setup": "npm install && npm --prefix web install",
+    "build": "npm --prefix web run build",
+    "start": "node server/index.js",
+    "dev:server": "node server/index.js",
+    "dev:web": "npm --prefix web run dev",
+    "test": "playwright test -c e2e/playwright.config.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}
